@@ -757,8 +757,8 @@ function handleLeaveOnlineClick() {
 
 // --- WebSocket Functions ---
 function connectWebSocket() {
-    // ** IMPORTANT: Replace YOUR-PROJECT-NAME with your actual Glitch project name! **
-    const wsUrl = `wss://jagged-ivy-biplane.glitch.me`; // Replace YOUR-PROJECT-NAME !
+    // Connect back to the same host that served the page (works on Railway and localhost)
+    const wsUrl = `${location.protocol === 'https:' ? 'wss' : 'ws'}://${location.host}`;
     console.log(`Attempting to connect to: ${wsUrl}`);
     setGameMessage(`Connecting to server...`, true);
     connectionStatusP.textContent = `Connecting...`;

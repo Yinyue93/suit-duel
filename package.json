@@ -12,7 +12,7 @@
     "ws": "^8.18.1"
   },
   "engines": {
-    "node": "14.x"
+    "node": ">=18"
   },
   "repository": {
     "url": "https://glitch.com/edit/#!/YOUR_PROJECT_NAME"
